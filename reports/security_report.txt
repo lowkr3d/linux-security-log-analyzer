@@ -6,3 +6,9 @@ Failed attempts: 5
 Targeted account: root
 Conclusion: suspicious brute force activity, not proof of compromise
 
+Security Recommendations
+ 1. Investigate the suspicious IP address.
+ 2. Consider temporarily blocking repeated malicious sources.
+ 3. Review SSH authentication policies.
+ 4. Disable unnecessary root login access.
+ 5. Monitor future authentication failures. 
