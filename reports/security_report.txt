@@ -1,0 +1,8 @@
+Total attempts: 14
+Successful: 4
+Failed: 10
+Most suspicious IP: 10.10.10.25
+Failed attempts: 5
+Targeted account: root
+Conclusion: suspicious brute force activity, not proof of compromise
+

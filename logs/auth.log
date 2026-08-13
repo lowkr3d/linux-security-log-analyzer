@@ -1,0 +1,14 @@
+Aug 13 08:01:22 server sshd[1001]: Accepted password for admin from 192.168.1.10 port 52211 ssh2
+Aug 13 08:05:11 server sshd[1002]: Failed password for admin from 192.168.1.50 port 52215 ssh2
+Aug 13 08:05:18 server sshd[1003]: Failed password for admin from 192.168.1.50 port 52216 ssh2
+Aug 13 08:05:25 server sshd[1004]: Failed password for admin from 192.168.1.50 port 52217 ssh2
+Aug 13 08:06:01 server sshd[1005]: Accepted password for john from 192.168.1.20 port 52218 ssh2
+Aug 13 08:10:44 server sshd[1006]: Failed password for root from 10.10.10.25 port 52301 ssh2
+Aug 13 08:10:49 server sshd[1007]: Failed password for root from 10.10.10.25 port 52302 ssh2
+Aug 13 08:10:55 server sshd[1008]: Failed password for root from 10.10.10.25 port 52303 ssh2
+Aug 13 08:11:03 server sshd[1009]: Failed password for root from 10.10.10.25 port 52304 ssh2
+Aug 13 08:11:11 server sshd[1010]: Failed password for root from 10.10.10.25 port 52305 ssh2
+Aug 13 08:15:22 server sshd[1011]: Accepted password for admin from 192.168.1.10 port 52320 ssh2
+Aug 13 08:20:33 server sshd[1012]: Failed password for test from 172.16.0.15 port 52330 ssh2
+Aug 13 08:21:12 server sshd[1013]: Failed password for test from 172.16.0.15 port 52331 ssh2
+Aug 13 08:22:01 server sshd[1014]: Accepted password for mary from 192.168.1.30 port 52340 ssh2
